@@ -1,0 +1,32 @@
+[
+    {
+        "id": "T1",
+        "patient_id": "P001",
+        "diagnosis": "Invasive Ductal Carcinoma, HER2+",
+        "transcript": "Dr. A: Bonjour tout le monde. On discute le cas de Mme Fatima, 45 ans. Elle a une masse au sein gauche.\nDr. B: Oui, la biopsie a montré un carcinome canalaire infiltrant. IHC confirme HER2 positif (3+).\nDr. A: D'accord. Pour le traitement, on commence par la chimio néoadjuvante?\nDr. C: Oui, exactement. Mais il faut ajouter le Trastuzumab aussi, n'est-ce pas?\nDr. B: Oui, Trastuzumab est essentiel pour HER2+. On peut aussi considérer Pertuzumab si disponible.\nDr. A: Wakha, donc on valide: Taxotere + Carboplatine + Trastuzumab + Pertuzumab.\nDr. C: C'est noté. On revoit après 6 cycles."
+    },
+    {
+        "id": "T2",
+        "patient_id": "P002",
+        "diagnosis": "Triple Negative",
+        "transcript": "Dr. A: Le cas suivant, Mme Khadija. Tumeur de 3cm. Triple négatif.\nDr. B: Triple négatif, c'est agressif. Pas de récepteurs hormonaux.\nDr. C: Donc pas d'hormonothérapie. Il faut une chimio forte.\nDr. A: On part sur AC-T dose dense?\nDr. B: Oui, Doxorubicine et Cyclophosphamide, suivi de Paclitaxel.\nDr. C: Est-ce qu'on ajoute l'immunothérapie? Pembrolizumab?\nDr. A: Si elle est PD-L1 positive, oui. On a le résultat?\nDr. B: Pas encore. On attend l'anapath.\nDr. A: Ok, on attend le PD-L1 pour décider du Pembrolizumab."
+    },
+    {
+        "id": "T3",
+        "patient_id": "P003",
+        "diagnosis": "HR+ HER2- (Non-Compliant Scenario)",
+        "transcript": "Dr. A: Cas de Mme Amina. HR positif, HER2 négatif.\nDr. B: Tumeur petite, T1c. Ganglions négatifs.\nDr. C: On fait une chirurgie conservatrice?\nDr. A: Oui, tumorectomie prévue.\nDr. B: Et après? Juste radiothérapie?\nDr. C: Oui, radiothérapie. Et surveillance.\nDr. A: Attendez, elle est HR+. On ne donne pas d'hormonothérapie?\nDr. B: Ah, j'ai oublié. Oui, Tamoxifène ou AI.\nDr. C: On doit l'ajouter au plan."
+    },
+    {
+        "id": "T4",
+        "patient_id": "P004",
+        "diagnosis": "HER2+ Residual Disease",
+        "transcript": "Dr. A: Mme Zineb. Elle a fini sa chimio néoadjuvante pour son HER2+.\nDr. B: La chirurgie a montré qu'il reste de la maladie résiduelle (ypT1).\nDr. C: Donc pas de pCR (réponse complète pathologique).\nDr. A: On continue le Trastuzumab seul?\nDr. B: Non, selon l'étude KATHERINE, il faut changer.\nDr. C: Oui, on doit passer au T-DM1 (Kadcyla).\nDr. A: D'accord, Kadcyla pour 14 cycles."
+    },
+    {
+        "id": "T5",
+        "patient_id": "P005",
+        "diagnosis": "Luminal B (High Ki67)",
+        "transcript": "Dr. A: Mme Samira. HR+, HER2-. Mais Ki67 est à 40%.\nDr. B: C'est un Luminal B alors. Haut risque de récidive.\nDr. C: On ne peut pas se contenter de l'hormonothérapie seule.\nDr. A: Il faut une chimiothérapie adjuvante d'abord.\nDr. B: Oui, Anthracyclines et Taxanes.\nDr. C: Et ensuite l'hormonothérapie."
+    }
+]

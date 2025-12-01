@@ -1,0 +1,81 @@
+[
+  {
+    "id": "G1",
+    "topic": "HER2+ Treatment",
+    "condition": "HER2 Positive",
+    "recommendation": "Trastuzumab + Pertuzumab + Chemotherapy",
+    "source": "NCCN Guidelines v1.2024",
+    "nodes": [
+      "HER2+",
+      "Trastuzumab",
+      "Pertuzumab",
+      "Chemotherapy"
+    ]
+  },
+  {
+    "id": "G2",
+    "topic": "HR+ HER2- Treatment (Luminal A)",
+    "condition": "HR Positive, HER2 Negative, Low Risk",
+    "recommendation": "Endocrine Therapy + CDK4/6 Inhibitor",
+    "source": "ESMO Guidelines 2023",
+    "nodes": [
+      "HR+",
+      "HER2-",
+      "Endocrine Therapy",
+      "CDK4/6 Inhibitor",
+      "Luminal A"
+    ]
+  },
+  {
+    "id": "G3",
+    "topic": "Triple Negative Treatment",
+    "condition": "Triple Negative (ER-, PR-, HER2-)",
+    "recommendation": "Chemotherapy + Immunotherapy (Pembrolizumab)",
+    "source": "NCCN Guidelines v1.2024",
+    "nodes": [
+      "Triple Negative",
+      "Chemotherapy",
+      "Pembrolizumab"
+    ]
+  },
+  {
+    "id": "G4",
+    "topic": "Early Stage Surgery",
+    "condition": "Early Stage (T1-T2, N0)",
+    "recommendation": "Breast Conserving Surgery (BCS) + Radiation",
+    "source": "NCCN Guidelines v1.2024",
+    "nodes": [
+      "Early Stage",
+      "BCS",
+      "Radiation"
+    ]
+  },
+  {
+    "id": "G5",
+    "topic": "Residual Disease HER2+",
+    "condition": "HER2 Positive, Residual Disease post-neoadjuvant",
+    "recommendation": "T-DM1 (Kadcyla)",
+    "source": "KATHERINE Trial / NCCN",
+    "nodes": [
+      "HER2+",
+      "Residual Disease",
+      "T-DM1",
+      "Kadcyla"
+    ]
+  },
+  {
+    "id": "G6",
+    "topic": "Luminal B Treatment",
+    "condition": "HR Positive, HER2 Negative, High Ki67",
+    "recommendation": "Chemotherapy followed by Endocrine Therapy",
+    "source": "St. Gallen Consensus",
+    "nodes": [
+      "HR+",
+      "HER2-",
+      "High Ki67",
+      "Chemotherapy",
+      "Endocrine Therapy",
+      "Luminal B"
+    ]
+  }
+]
