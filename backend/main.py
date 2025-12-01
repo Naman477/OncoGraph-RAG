@@ -3,7 +3,7 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel
 import os
 import json
-from .rag_engine import OncoRAGEngine
+from rag_engine import OncoRAGEngine
 
 app = FastAPI(title="OncoGraph-RAG API")
 
@@ -70,4 +70,4 @@ def analyze_transcript(request: TranscriptRequest):
 
 if __name__ == "__main__":
     import uvicorn
-    uvicorn.run(app, host="0.0.0.0", port=8000)
+    uvicorn.run(app, host="0.0.0.0", port=8002)

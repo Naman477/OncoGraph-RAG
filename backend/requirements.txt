@@ -6,3 +6,6 @@ sentence-transformers
 numpy
 pandas
 pydantic
+langchain
+langchain-openai
+python-dotenv

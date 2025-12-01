@@ -8,45 +8,35 @@
 This system addresses the critical gap of **"Compliance Validation"** in clinical AI, ensuring that generated treatment recommendations are not just semantically relevant but also logically correct.
 
 ## 🚀 Key Features
--   **Hybrid Retrieval Engine**: Combines **Vector Search** (ChromaDB) for unstructured text with **Graph Traversal** (NetworkX) for structured rules.
--   **Compliance Guardrails**: Automatically flags treatment plans that deviate from the "Gold Standard" guidelines.
--   **Real-time Dashboard**: Interactive UI for monitoring RCP discussions and visualizing compliance status.
+-   **Hybrid Intelligence Engine**: 
+    -   **AI Mode**: Uses **LangChain** and **GPT-4o** to intelligently analyze transcripts against guidelines.
+    -   **Heuristic Fallback**: Safely reverts to rule-based logic if no API key is present.
+-   **Medical Knowledge Graph**: Enforces "Gold Standard" clinical pathways using Graph Traversal.
+-   **Modern UI/UX**: A stunning, dark-themed interface built with **Tailwind CSS v4** and **Framer Motion**, featuring glassmorphism and smooth animations.
+-   **Real-time Dashboard**: Interactive chat-style interface for monitoring doctor-patient interactions.
 -   **Analytics Suite**: Comprehensive charts for tracking compliance trends and identifying common clinical deviations.
--   **Knowledge Base Search**: Direct access to the structured guideline database.
 
 ## 🛠️ Tech Stack
--   **Backend**: Python, FastAPI, NetworkX, ChromaDB, Sentence-Transformers.
--   **Frontend**: React, Vite, TailwindCSS (via Vanilla CSS), Recharts, Lucide-React.
+-   **Backend**: Python, FastAPI, **LangChain**, **OpenAI**, NetworkX, ChromaDB.
+-   **Frontend**: React, Vite, **Tailwind CSS v4**, **Framer Motion**, Recharts, Lucide-React.
 -   **Data**: Synthetic Transcripts (Darija/French code-switching) & NCCN/ESMO-inspired Knowledge Base.
 
-## 📸 Visualizations & Screenshots
+## 📸 Visualizations
+The application features a completely redesigned UI:
 
 ### 1. Real-time Compliance Dashboard
 The dashboard analyzes the live transcript, extracts entities, and validates them against the graph.
-![Dashboard Analysis](assets/dashboard_analysis.png)
+![Dashboard Analysis](assets/dashboard_new.png)
 
 ### 2. Analytics & Statistics
 Track the overall performance and compliance rates of the RCP decisions.
-![Stats Dashboard](assets/stats_dashboard.png)
+![Stats Dashboard](assets/analytics_new.png)
 
-### 3. Advanced Analytics
-Detailed breakdown of case distributions and compliance trends.
-
-| Case Distribution | Compliance Heatmap |
-| :---: | :---: |
-| ![Bar](assets/case_distribution_bar.png) | ![Heatmap](assets/compliance_heatmap.png) |
-
-| Compliance Trend | Overall Status |
-| :---: | :---: |
-| ![Line](assets/compliance_trend_line.png) | ![Pie](assets/compliance_pie.png) |
+### 3. Knowledge Base Search
+Search for clinical guidelines and protocols.
+![Search Interface](assets/search_new.png)
 
 ## 📦 Installation & Setup
-
-### Prerequisites
--   Python 3.10+
--   Node.js 18+
-
-### 1. Clone the Repository
 ```bash
 git clone https://github.com/yourusername/OncoGraph-RAG.git
 cd OncoGraph-RAG
@@ -55,24 +45,35 @@ cd OncoGraph-RAG
 ### 2. Backend Setup
 ```bash
 cd backend
+# Install dependencies (including LangChain)
 pip install -r requirements.txt
+
+# (Optional) Enable AI Mode
+# Rename .env.example to .env and add your OpenAI API Key
+# cp .env.example .env
+
 # Start the API Server
-uvicorn main:app --reload --port 8002
+python main.py
 ```
+*Server runs on `http://localhost:8002`*
 
 ### 3. Frontend Setup
 ```bash
 cd ../frontend
+# Install dependencies
 npm install
+
 # Start the React App
 npm run dev
 ```
+*App runs on `http://localhost:5173`*
 
 ## 🧪 Usage
-1.  Open the application in your browser (default: `http://localhost:5173` or similar).
+1.  Open the application in your browser (`http://localhost:5173`).
 2.  **RCP Dashboard**: Select a patient case (e.g., "P001") to see the real-time analysis.
-3.  **Knowledge Base**: Use the "Search" tab to query specific guidelines (e.g., "HER2").
-4.  **Analytics**: View the "Analytics" tab for high-level statistics.
+3.  **AI Analysis**: If configured, the AI will automatically generate a detailed compliance report. Otherwise, the heuristic engine will provide a standard report.
+4.  **Knowledge Base**: Use the "Search" tab to query specific guidelines (e.g., "HER2").
+5.  **Analytics**: View the "Analytics" tab for high-level statistics.
 
 ## 📄 License
 This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
